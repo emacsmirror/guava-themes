@@ -499,6 +499,14 @@
    `(prescient-primary-highlight ((,class (:foreground ,gt-tetradic-c-0 :weight bold))))
    `(prescient-secondary-highlight ((,class (:foreground ,gt-tetradic-c-1 :underline t :weight bold))))
 
+   ;; avy
+   `(avy-background-face ((,class (:foreground ,gt-shadow :inherit shadow))))
+   `(avy-goto-char-timer-face ((,class (:foreground ,gt-hl-1 :inherit highlight))))
+   `(avy-lead-face ((,class (:foreground ,gt-white :background ,gt-tetradic-c-0))))
+   `(avy-lead-face-0 ((,class (:foreground ,gt-white :background ,gt-tetradic-c-1))))
+   `(avy-lead-face-1 ((,class (:foreground ,gt-white :background ,gt-tetradic-c-2))))
+   `(avy-lead-face-2 ((,class (:foreground ,gt-white :background ,gt-tetradic-c-3))))
+
    ;; envrc
    `(envrc-mode-line-error-face ((,class (:foreground ,gt-ml-error :inherit error))))
    `(envrc-mode-line-denied-face ((,class (:foreground ,gt-ml-warning :inherit warning))))
