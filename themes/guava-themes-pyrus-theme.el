@@ -61,9 +61,6 @@
        (gt-magenta                   "#D65C9A")
 
        ;; Harmonic colors
-       (gt-complementary-a-0         "#4680DE")
-       (gt-complementary-a-1         "#DE4680")
-
        (gt-tetradic-a-0              "#F3A5A2")
        (gt-tetradic-a-1              "#C8F3A2")
        (gt-tetradic-a-2              "#CDA2F3")
@@ -73,6 +70,11 @@
        (gt-tetradic-b-1              "#B1BE82")
        (gt-tetradic-b-2              "#BE8293")
        (gt-tetradic-b-3              "#82BEAD")
+
+       (gt-tetradic-c-0              "#5846DE")
+       (gt-tetradic-c-1              "#DE4680")
+       (gt-tetradic-c-2              "#CCDE46")
+       (gt-tetradic-c-3              "#46DEA4")
 
        ;; Symbolic colors
        (gt-mode-line-1               gt-deep-green)
@@ -138,10 +140,10 @@
        (gt-interpolated-a-8          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.65))
        (gt-interpolated-a-9          (guava-themes--color-interpolation gt-white gt-interpolated-a-0 0.60)))
 
+
+
   (custom-theme-set-faces
    'guava-themes-pyrus
-
-
 
    ;; built-in faces
 
@@ -490,8 +492,8 @@
    `(orderless-match-face-3 ((,class (:foreground ,gt-tetradic-b-3 :weight bold))))
 
    ;; prescient (vertico-prescient-enable-filtering, corfu-prescient-enable-filtering)
-   `(prescient-primary-highlight ((,class (:foreground ,gt-complementary-a-0 :weight bold))))
-   `(prescient-secondary-highlight ((,class (:foreground ,gt-complementary-a-1 :underline t :weight bold))))
+   `(prescient-primary-highlight ((,class (:foreground ,gt-tetradic-c-0 :weight bold))))
+   `(prescient-secondary-highlight ((,class (:foreground ,gt-tetradic-c-1 :underline t :weight bold))))
 
    ;; envrc
    `(envrc-mode-line-error-face ((,class (:foreground ,gt-ml-error :inherit error))))
