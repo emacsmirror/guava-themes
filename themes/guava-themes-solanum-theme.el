@@ -191,6 +191,9 @@
    ;; fringe
    `(fringe ((,class (:foreground ,gt-fl-builtin :background ,gt-bg-1))))
 
+   ;; margin
+   `(margin ((,class (:inherit default))))
+
    ;; line-number
    `(line-number ((,class (:foreground ,gt-fg-1 :inherit default))))
    `(line-number-current-line ((,class (:foreground ,gt-mode-line-1 :weight bold :inherit (highlight line-number)))))
