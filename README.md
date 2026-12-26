@@ -90,7 +90,7 @@ To test **guava-themes** use the following commands in your Linux terminal:
 
 ```shell
 cd /path/to/guava-themes/tests
-emacs --batch -l guava-themes-tests.el
+emacs -Q --batch -l guava-themes-tests.el
 ```
 
 ## Screenshots
