@@ -436,6 +436,9 @@
    `(ibuffer-locked-buffer ((,class (:weight bold :foreground ,gt-bf-change))))
    `(ibuffer-filter-group-name ((,class (:foreground ,gt-mode-line-1 :inherit bold))))
 
+   ;; textsec
+   `(textsec-suspicious ((,class (:weight bold :foreground ,gt-white :background ,gt-bf-error))))
+
 
 
    ;; third-party packages
