@@ -1,6 +1,6 @@
 ;;; guava-themes-vaccinium-theme.el --- A theme inspired by blueberry colors -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025-2026
+;; Copyright (C) 2025-2027
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Mar 22, 2026

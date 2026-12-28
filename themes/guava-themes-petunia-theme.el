@@ -1,6 +1,6 @@
 ;;; guava-themes-petunia-theme.el --- A theme inspired by petunia colors -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025-2026
+;; Copyright (C) 2025-2027
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Apr 19, 2026

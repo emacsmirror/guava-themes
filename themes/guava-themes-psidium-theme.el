@@ -1,6 +1,6 @@
 ;;; guava-themes-psidium-theme.el --- A theme inspired by guava colors -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025-2026
+;; Copyright (C) 2025-2027
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Dec 07, 2025

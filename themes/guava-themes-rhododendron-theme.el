@@ -1,6 +1,6 @@
 ;;; guava-themes-rhododendron-theme.el --- A theme inspired by the azalea tree colors -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025-2026
+;; Copyright (C) 2025-2027
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Jan 19, 2026

@@ -1,6 +1,6 @@
 ;;; guava-themes-pyrus-theme.el --- A theme inspired by pear colors -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025-2026
+;; Copyright (C) 2025-2027
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Apr 16, 2026

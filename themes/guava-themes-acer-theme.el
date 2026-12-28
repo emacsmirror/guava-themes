@@ -1,6 +1,6 @@
 ;;; guava-themes-acer-theme.el --- A theme inspired by maple colors -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025-2026
+;; Copyright (C) 2025-2027
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Jan 12, 2026

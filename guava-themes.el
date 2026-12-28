@@ -1,6 +1,6 @@
 ;;; guava-themes.el --- A pack of plant-inspired themes -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2025-2026
+;; Copyright (C) 2025-2027
 
 ;; Author: Geralld Borbón <geralldborbon@gmail.com>
 ;; Created: Dec 07, 2025
