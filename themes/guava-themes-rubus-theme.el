@@ -509,7 +509,7 @@
 
    ;; avy
    `(avy-background-face ((,class (:foreground ,gt-shadow :inherit shadow))))
-   `(avy-goto-char-timer-face ((,class (:foreground ,gt-hl-1 :inherit highlight))))
+   `(avy-goto-char-timer-face ((,class (:background ,gt-hl-1 :inherit highlight))))
    `(avy-lead-face ((,class (:foreground ,gt-white :background ,gt-tetradic-c-0))))
    `(avy-lead-face-0 ((,class (:foreground ,gt-white :background ,gt-tetradic-c-1))))
    `(avy-lead-face-1 ((,class (:foreground ,gt-white :background ,gt-tetradic-c-2))))
