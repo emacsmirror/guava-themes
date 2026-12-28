@@ -193,6 +193,12 @@ respectively, red, green, or blue."
             (nth rgbc2 rgb-list) c1))
     (apply #'format "#%02x%02x%02x" rgb-list)))
 
+(defun guava-themes-flymake-setup ()
+  "Change `flymake-mode' echo faces to `error', `warning', and `success'."
+  (put 'flymake-error 'echo-face 'error)
+  (put 'flymake-warning 'echo-face 'warning)
+  (put 'flymake-note 'echo-face 'success))
+
 
 
 ;;;###autoload

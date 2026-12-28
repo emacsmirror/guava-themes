@@ -60,6 +60,10 @@ You can install **guava-themes** from [MELPA](https://snapshots.melpa.org/#/gett
   (visible-bell t)
   :config
   (load-theme 'guava-themes-psidium t)
+
+  ;; Change ‘flymake-mode’ echo faces to ‘error’, ‘warning’, and ‘success’.
+  (with-eval-after-load 'flymake
+    (guava-themes-flymake-setup))
   )
 ```
 
@@ -81,6 +85,10 @@ You can install **guava-themes** from [MELPA](https://snapshots.melpa.org/#/gett
 (setopt visible-bell t)
 
 (load-theme 'guava-themes-psidium t)
+
+;; Change ‘flymake-mode’ echo faces to ‘error’, ‘warning’, and ‘success’.
+(with-eval-after-load 'flymake
+  (guava-themes-flymake-setup))
 ```
 
 </details>
